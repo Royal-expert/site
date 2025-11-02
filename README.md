@@ -1,4 +1,4 @@
-# 💼 Samuel Bodunde — Portfolio Website
+# 💼 Bodunde Royal — Portfolio Website
 
 A minimal, professional portfolio built with pure **HTML5** and **CSS3**, showcasing expertise in Website Design, IT, and Software Development.  
 Deployed on **Netlify**, integrated with **Google Analytics (GA4)** for traffic insights.
